@@ -1,0 +1,200 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Lewis Hamilton — F1 Legend</title>
+  <meta name="description" content="A fan site celebrating Lewis Hamilton — his career, records, photos and latest news." />
+  <style>
+    :root{
+      --accent:#00a8ff;
+      --dark:#0b0f17;
+      --muted:#6b7280;
+      --card:#0f1724;
+      --glass: rgba(255,255,255,0.04);
+      font-family: Inter, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+    }
+    *{box-sizing:border-box}
+    body{margin:0;background:linear-gradient(180deg,#071226 0%, #0b1220 100%);color:#e6eef8;line-height:1.45}
+    header{display:flex;align-items:center;justify-content:space-between;padding:20px 28px;background:linear-gradient(90deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));backdrop-filter: blur(6px);position:sticky;top:0;z-index:50}
+    .brand{display:flex;align-items:center;gap:12px}
+    .logo{width:46px;height:46px;border-radius:8px;background:var(--accent);display:flex;align-items:center;justify-content:center;color:var(--dark);font-weight:700}
+    nav a{color:inherit;text-decoration:none;margin-left:18px;font-weight:600;opacity:0.9}
+    .container{max-width:1100px;margin:36px auto;padding:0 20px}
+
+    .hero{display:grid;grid-template-columns:1fr 380px;gap:28px;align-items:center}
+    .card{background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));padding:28px;border-radius:14px;box-shadow:0 6px 18px rgba(2,6,23,0.6)}
+    h1{font-size:32px;margin:0 0 8px}
+    p.lead{color:var(--muted);margin:0 0 18px}
+    .stats{display:flex;gap:14px;margin-top:12px}
+    .stat{background:var(--glass);padding:12px 16px;border-radius:10px;text-align:center;min-width:92px}
+    .stat strong{display:block;font-size:20px}
+    .profile-photo{width:100%;height:100%;border-radius:10px;overflow:hidden;background:#111}
+    .profile-photo img{width:100%;height:100%;object-fit:cover;display:block}
+
+    .grid{display:grid;grid-template-columns:1fr 360px;gap:22px;margin-top:22px}
+    .achievements li{margin-bottom:10px}
+    .gallery{display:grid;grid-template-columns:repeat(2,1fr);gap:8px}
+    .gallery img{width:100%;height:120px;object-fit:cover;border-radius:8px}
+
+    .timeline{margin-top:18px}
+    .timeline-item{padding:12px;border-left:3px solid rgba(255,255,255,0.03);margin-left:8px;margin-bottom:12px}
+
+    footer{margin-top:36px;padding:20px;text-align:center;color:var(--muted)}
+
+    /* responsive */
+    @media (max-width:900px){
+      .hero{grid-template-columns:1fr;}
+      .grid{grid-template-columns:1fr}
+      .profile-photo{height:260px}
+      nav a{display:none}
+    }
+
+    /* simple button */
+    .btn{display:inline-block;padding:10px 14px;border-radius:10px;background:var(--accent);color:#062033;font-weight:700;text-decoration:none}
+
+    /* small utilities */
+    .muted{color:var(--muted)}
+    .small{font-size:13px}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="brand">
+      <div class="logo">LH</div>
+      <div>
+        <div style="font-weight:800">Lewis Hamilton</div>
+        <div class="small muted">7× World Champion • Mercedes-AMG Petronas</div>
+      </div>
+    </div>
+    <nav>
+      <a href="#about">About</a>
+      <a href="#career">Career</a>
+      <a href="#gallery">Gallery</a>
+      <a href="#news">News</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <div class="card">
+        <h1>Lewis Hamilton — Formula 1 Champion</h1>
+        <p class="lead">One of the most successful drivers in the history of Formula 1. Known for exceptional racecraft, seven world championships, and outspoken activism off-track.</p>
+        <div class="stats">
+          <div class="stat"><span class="small muted">World Titles</span><strong>7</strong></div>
+          <div class="stat"><span class="small muted">Grand Prix Wins</span><strong>103+</strong></div>
+          <div class="stat"><span class="small muted">Pole Positions</span><strong>103+</strong></div>
+        </div>
+
+        <div class="timeline">
+          <div class="timeline-item">
+            <strong>Early years</strong>
+            <div class="small muted">Born: January 7, 1985 — Began karting at age 8</div>
+          </div>
+          <div class="timeline-item">
+            <strong>F1 Debut</strong>
+            <div class="small muted">2007 with McLaren — runner-up in rookie season</div>
+          </div>
+          <div class="timeline-item">
+            <strong>Championships</strong>
+            <div class="small muted">First title: 2008. Later titles: 2014, 2015, 2017, 2018, 2019, 2020</div>
+          </div>
+        </div>
+      </div>
+
+      <aside class="card profile-photo">
+        <!-- Replace the src below with a real image file name or URL. Make sure to include image credits if used publicly. -->
+        <img src="https://via.placeholder.com/600x800?text=Lewis+Hamilton" alt="Lewis Hamilton portrait" />
+      </aside>
+    </section>
+
+    <section class="grid">
+      <div class="card">
+        <h2 id="about">About</h2>
+        <p class="muted">Lewis Hamilton is a British racing driver who has become a global sporting icon. Off the track, he is active in philanthropy, environmental causes, and diversity initiatives within motorsport.</p>
+
+        <h3 style="margin-top:18px">Career highlights</h3>
+        <ul class="achievements">
+          <li><strong>7 World Championships</strong> — tied for the most in F1 history.</li>
+          <li><strong>100+ Grand Prix wins</strong> — most race wins of any driver.</li>
+          <li><strong>Multiple team partnerships</strong> — notably McLaren (2007–2012) and Mercedes (2013–present).</li>
+        </ul>
+
+        <h3 style="margin-top:14px">Notable facts</h3>
+        <p class="muted small">Known for his qualifying speed, wet-weather skill, and fierce on-track battles with rivals like Fernando Alonso, Nico Rosberg and Max Verstappen.</p>
+
+        <h3 style="margin-top:18px">Quick links</h3>
+        <p><a class="btn" href="#gallery">View gallery</a></p>
+      </div>
+
+      <aside class="card">
+        <h3 id="career">Recent season snapshot</h3>
+        <p class="muted small">This section is a placeholder — replace it with the current season's results, standings, and notable races.</p>
+
+        <h4 style="margin-top:12px">Season stats</h4>
+        <div class="small muted">Points: —<br/>Wins: —<br/>Podiums: —</div>
+
+        <h4 style="margin-top:14px">Top races</h4>
+        <ol class="small muted">
+          <li>Monaco GP — masterful performance</li>
+          <li>British GP — emotional home race</li>
+          <li>Abu Dhabi GP — championship decider highlights</li>
+        </ol>
+
+        <div style="margin-top:16px">
+          <a class="btn" href="#news">Latest news</a>
+        </div>
+      </aside>
+    </section>
+
+    <section class="card" id="gallery" style="margin-top:22px">
+      <h2>Gallery</h2>
+      <p class="muted small">Sample images — replace with official photos. Always credit image sources.</p>
+      <div class="gallery" style="margin-top:12px">
+        <img src="https://via.placeholder.com/400x300?text=Race+1" alt="race photo 1" />
+        <img src="https://via.placeholder.com/400x300?text=Race+2" alt="race photo 2" />
+        <img src="https://via.placeholder.com/400x300?text=Podium" alt="podium" />
+        <img src="https://via.placeholder.com/400x300?text=Behind+the+scenes" alt="behind the scenes" />
+      </div>
+    </section>
+
+    <section class="card" id="news" style="margin-top:22px">
+      <h2>News & Social</h2>
+      <p class="muted small">This feed is static in the template. To add live updates, integrate an API or embed official social media widgets.</p>
+      <article style="margin-top:12px">
+        <strong>Example — New partnership announced</strong>
+        <div class="small muted">Brief description of a headline. Replace with real news and a link.</div>
+      </article>
+    </section>
+
+    <section class="card" id="contact" style="margin-top:22px">
+      <h2>Contact & Credits</h2>
+      <p class="muted small">This is a fan site template. For official inquiries, contact Lewis Hamilton's management team or publicist. Do not use unofficial images without permission.</p>
+      <form onsubmit="alert('This is a demo form — wire up your backend to send messages.'); return false;" style="margin-top:12px;display:grid;gap:8px">
+        <input type="text" placeholder="Your name" style="padding:10px;border-radius:8px;border:1px solid rgba(255,255,255,0.04);background:transparent;color:inherit" required>
+        <input type="email" placeholder="Your email" style="padding:10px;border-radius:8px;border:1px solid rgba(255,255,255,0.04);background:transparent;color:inherit" required>
+        <textarea placeholder="Message" rows="4" style="padding:10px;border-radius:8px;border:1px solid rgba(255,255,255,0.04);background:transparent;color:inherit"></textarea>
+        <button class="btn" type="submit">Send message</button>
+      </form>
+    </section>
+
+    <footer>
+      <div class="small muted">Fan site template — not affiliated with Lewis Hamilton or his team. Replace placeholder images and facts with verified sources before publishing.</div>
+    </footer>
+  </main>
+
+  <script>
+    // small interactive improvement: smooth anchor scroll
+    document.querySelectorAll('a[href^="#"]').forEach(a=>{
+      a.addEventListener('click', e=>{
+        const id = a.getAttribute('href');
+        if(id.length>1){
+          e.preventDefault();
+          document.querySelector(id).scrollIntoView({behavior:'smooth',block:'start'});
+        }
+      })
+    })
+  </script>
+</body>
+</html>
